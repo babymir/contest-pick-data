@@ -1,28 +1,8 @@
 {
- "updatedAt": "2026-12-08",
+ "updatedAt": "2026-12-11",
  "items": [
   {
    "id": 0,
-   "title": "2027 서울국제정원박람회 작가정원 국제공모",
-   "host": "서울특별시",
-   "deadline": "2026-12-09",
-   "field": "디자인",
-   "effort": "day",
-   "topPrize": 10000000,
-   "totalPrize": null,
-   "openToAll": false,
-   "age": "",
-   "region": "",
-   "format": "",
-   "length": "",
-   "announce": "2027-01-06",
-   "note": "전문가 대상",
-   "sourceUrl": "https://www.seoul.go.kr/news/news_notice.do?nttNo=470211",
-   "findUrl": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112219",
-   "check": "verified"
-  },
-  {
-   "id": 1,
    "title": "2027 강원일보 신춘문예 작품공모",
    "host": "강원일보",
    "deadline": "2026-12-11",
@@ -42,7 +22,7 @@
    "check": "verified"
   },
   {
-   "id": 2,
+   "id": 1,
    "title": "2026 경찰청 인권주간 대국민 인권 슬로건 공모전",
    "host": "경찰청",
    "deadline": "2026-12-11",
@@ -62,7 +42,7 @@
    "check": "aggregator"
   },
   {
-   "id": 3,
+   "id": 2,
    "title": "호남권 반도체 첨단국가산업단지 브랜드 명칭 공모전",
    "host": "(재)전남테크노파크",
    "deadline": "2026-12-11",
@@ -82,7 +62,7 @@
    "check": "partial"
   },
   {
-   "id": 4,
+   "id": 3,
    "title": "2026 음성군 블로그 공모전",
    "host": "음성군",
    "deadline": "2026-12-11",
@@ -98,11 +78,11 @@
    "announce": "2026-12-18",
    "note": "",
    "sourceUrl": null,
-   "findUrl": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112436",
+   "findUrl": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113012",
    "check": "aggregator"
   },
   {
-   "id": 5,
+   "id": 4,
    "title": "2026 충청남도 교통안전 콘텐츠 공모전",
    "host": "충청남도 자치경찰위원회",
    "deadline": "2026-12-11",
@@ -118,11 +98,11 @@
    "announce": "",
    "note": "",
    "sourceUrl": "https://www.chungnam.go.kr/contest/competition/codeManage/list.do?menuNo=2600005",
-   "findUrl": "https://www.all-con.co.kr/view/contest/544955",
+   "findUrl": "https://thinkyou.co.kr/contest/68038/",
    "check": "partial"
   },
   {
-   "id": 6,
+   "id": 5,
    "title": "2026년 장애인식개선 표어공모전 「다름의 가치를 잇다」",
    "host": "음성군장애인복지관",
    "deadline": "2026-12-11",
@@ -142,7 +122,7 @@
    "check": "partial"
   },
   {
-   "id": 7,
+   "id": 6,
    "title": "2026 KRIHS 인터랙티브 리포트 데이터 스토리 챌린지",
    "host": "국토연구원",
    "deadline": "2026-12-11",
@@ -162,7 +142,7 @@
    "check": "verified"
   },
   {
-   "id": 8,
+   "id": 7,
    "title": "2026 비 마이 에이전트(Be My Agent) 공모전",
    "host": "과학기술정보통신부, 한국지능정보사회진흥원(NIA) / 주관 (주)카카오",
    "deadline": "2026-12-11",
@@ -182,7 +162,7 @@
    "check": "verified"
   },
   {
-   "id": 9,
+   "id": 8,
    "title": "2026년 김천시시설관리공단 재난·안전 아이디어 공모전",
    "host": "김천시시설관리공단",
    "deadline": "2026-12-11",
@@ -202,7 +182,7 @@
    "check": "aggregator"
   },
   {
-   "id": 10,
+   "id": 9,
    "title": "PIECE OF STORY",
    "host": "스튜디오 여백",
    "deadline": "2026-12-11",
@@ -222,7 +202,7 @@
    "check": "partial"
   },
   {
-   "id": 11,
+   "id": 10,
    "title": "체육시설안전45 체크리스트 개선사례 공모전",
    "host": "국민체육진흥공단",
    "deadline": "2026-12-11",
@@ -242,7 +222,7 @@
    "check": "verified"
   },
   {
-   "id": 12,
+   "id": 11,
    "title": "2027년 사단법인 한국극작가협회 신춘문예 공모",
    "host": "한국극작가협회",
    "deadline": "2026-12-11",
@@ -258,11 +238,11 @@
    "announce": "2027-01 중",
    "note": "협회 홈페이지(playwright.or.kr)가 보안 인증서 오류로 열리지 않아 위비티·링커리어 값 사용. 신인 대상(등단 기준은 원문 미확인), 단막희곡 200만·어린이청소년극 100만, AI 활용작 제외.",
    "sourceUrl": null,
-   "findUrl": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112504",
+   "findUrl": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202611260001",
    "check": "aggregator"
   },
   {
-   "id": 13,
+   "id": 12,
    "title": "2027 한라일보 신춘문예 공모",
    "host": "한라일보",
    "deadline": "2026-12-11",
@@ -282,7 +262,7 @@
    "check": "partial"
   },
   {
-   "id": 14,
+   "id": 13,
    "title": "2027 전북도민일보 신춘문예 공모",
    "host": "전북도민일보",
    "deadline": "2026-12-12",
@@ -302,7 +282,7 @@
    "check": "verified"
   },
   {
-   "id": 15,
+   "id": 14,
    "title": "무역투자연구센터 Post 수출 1조 달러 아이디어 공모전",
    "host": "KOTRA 무역투자연구센터(추정)",
    "deadline": "2026-12-13",
@@ -318,11 +298,11 @@
    "announce": "2026-12-18",
    "note": "링커리어 전재, 최종 PT 필수",
    "sourceUrl": null,
-   "findUrl": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112703",
+   "findUrl": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611260048",
    "check": "partial"
   },
   {
-   "id": 16,
+   "id": 15,
    "title": "2026년 청년 모두를 위한 재무상담 우수사례 수기 공모전",
    "host": "서민금융진흥원",
    "deadline": "2026-12-13",
@@ -342,7 +322,7 @@
    "check": "partial"
   },
   {
-   "id": 17,
+   "id": 16,
    "title": "한국세라믹기술원 대국민 안전제안 공모전",
    "host": "한국세라믹기술원",
    "deadline": "2026-12-13",
@@ -358,11 +338,11 @@
    "announce": "",
    "note": "소통24 12/3 종료 표기와 불일치, 커피쿠폰",
    "sourceUrl": null,
-   "findUrl": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112451",
+   "findUrl": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113209",
    "check": "aggregator"
   },
   {
-   "id": 18,
+   "id": 17,
    "title": "우리 동네 무명(無名) 공간 명칭 아이디어 공모",
    "host": "가평군",
    "deadline": "2026-12-14",
@@ -382,7 +362,47 @@
    "check": "verified"
   },
   {
+   "id": 18,
+   "title": "2027 광석이 다시 만나기 경연",
+   "host": "김광석추모사업회",
+   "deadline": "2026-12-14",
+   "field": "기타",
+   "effort": "day",
+   "topPrize": 2000000,
+   "totalPrize": 8000000,
+   "openToAll": false,
+   "age": "13세 이상",
+   "region": "",
+   "format": "이메일: 신청서+창작곡 악보(JPG/PDF)+음원·영상(MP3/MP4), 김광석 노래 1곡+미발표 창작곡 1곡",
+   "length": "2곡",
+   "announce": "2026-12-22",
+   "note": "음악 경연(본선 2027-01-06 라이브 연주 필수). 공식 인스타그램 공지는 열람 못 해 올콘 값 사용, 마감 12/14 오후 2시. 접수 시작일은 올콘 11/16·링커리어 11/21로 다르며, 참가비 언급 없음.",
+   "sourceUrl": null,
+   "findUrl": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113131",
+   "check": "aggregator"
+  },
+  {
    "id": 19,
+   "title": "효사랑 가족하모니 노래자랑",
+   "host": "화성신문사",
+   "deadline": "2026-12-14",
+   "field": "기타",
+   "effort": "hours",
+   "topPrize": null,
+   "totalPrize": null,
+   "openToAll": false,
+   "age": "화성시 거주 65세 이상 어르신 1명 이상 포함",
+   "region": "화성시(어르신만, 다른 가족은 무관)",
+   "format": "이메일: 참가신청서+개인정보 동의서+가족이 함께 노래하는 영상(MP4)",
+   "length": "노래 영상 1편",
+   "announce": "2026-12-26",
+   "note": "2세대 이상 직계가족 팀 노래자랑, 시상은 현물(대상 60인치 TV, 100만 원 상당). 원문은 신청·영상 모두 12/14 21시 마감이나 올콘 유의사항엔 신청 12/2·영상 12/6 마감으로 적혀 있음. 발표일은 본선(동탄반석아트홀) 날짜이며, 참가비 언급 없음.",
+   "sourceUrl": "https://m.ihsnews.com/60137",
+   "findUrl": "https://www.all-con.co.kr/view/contest/545638",
+   "check": "verified"
+  },
+  {
+   "id": 20,
    "title": "2026년 건전한 낚시문화 콘텐츠 공모전",
    "host": "해양수산부",
    "deadline": "2026-12-14",
@@ -402,7 +422,7 @@
    "check": "aggregator"
   },
   {
-   "id": 20,
+   "id": 21,
    "title": "2026 국가시범도시 AI 아이디어 · 기술 공모전",
    "host": "국토교통부",
    "deadline": "2026-12-14",
@@ -422,7 +442,7 @@
    "check": "verified"
   },
   {
-   "id": 21,
+   "id": 22,
    "title": "상상초월 무비대작전 - 제1회 RAYPLE AI 콘텐츠 공모전",
    "host": "주식회사 님에이아이(레이플 RAYPLE)",
    "deadline": "2026-12-15",
@@ -442,7 +462,7 @@
    "check": "verified"
   },
   {
-   "id": 22,
+   "id": 23,
    "title": "2026 청년 상담수기 공모 '올해의 마음어워즈'",
    "host": "수원시청소년청년재단",
    "deadline": "2026-12-16",
@@ -462,7 +482,7 @@
    "check": "aggregator"
   },
   {
-   "id": 23,
+   "id": 24,
    "title": "2027년 경찰대학 치안정책연구소 연구주제 공모",
    "host": "경찰대학 치안정책연구소",
    "deadline": "2026-12-16",
@@ -482,7 +502,7 @@
    "check": "partial"
   },
   {
-   "id": 24,
+   "id": 25,
    "title": "제60회 단종문화제 슬로건 공모전",
    "host": "(재)영월문화관광재단",
    "deadline": "2026-12-17",
@@ -502,7 +522,7 @@
    "check": "verified"
   },
   {
-   "id": 25,
+   "id": 26,
    "title": "2027 광남일보 신춘문예(위비티 표기: 한국문학대상)",
    "host": "광남일보",
    "deadline": "2026-12-17",
@@ -522,7 +542,7 @@
    "check": "verified"
   },
   {
-   "id": 26,
+   "id": 27,
    "title": "세종사이버대학교 상담심리학과 예술치료학과 공모전 (제6회 내마음의 식스센스?! -진짜 내 마음을 찾아라)",
    "host": "세종사이버대학교 상담심리학부",
    "deadline": "2026-12-20",
@@ -538,11 +558,11 @@
    "announce": "2027-01 중",
    "note": "자화상(음악·미술·영상 등) 또는 심리검사 에세이 중 택1. 개인 SNS 공개 업로드 필수. 총상금은 현금 합계(1등 70만, 2등 40만×2, 3등 20만×5), 장려 10명은 상품권.",
    "sourceUrl": "https://home.sjcu.ac.kr/counsel/news/notice.do?mode=view&articleNo=141155",
-   "findUrl": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112440",
+   "findUrl": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113047",
    "check": "verified"
   },
   {
-   "id": 27,
+   "id": 28,
    "title": "세종사이버대학교 전국민 AI 공모전 (AI 불씨)",
    "host": "세종사이버대학교",
    "deadline": "2026-12-20",
@@ -562,7 +582,7 @@
    "check": "verified"
   },
   {
-   "id": 28,
+   "id": 29,
    "title": "우리 삶 속의 생명과 돌봄 이야기 공모전",
    "host": "가톨릭꽃동네대학교(앵커사업단)",
    "deadline": "2026-12-22",
@@ -582,7 +602,27 @@
    "check": "aggregator"
   },
   {
-   "id": 29,
+   "id": 30,
+   "title": "커뮤니버시티 AI 공모전",
+   "host": "전남대학교 앵커사업단",
+   "deadline": "2026-12-22",
+   "field": "영상",
+   "effort": "day",
+   "topPrize": 1000000,
+   "totalPrize": 5200000,
+   "openToAll": false,
+   "age": "",
+   "region": "광주 거주자(대학 부문은 전남대 광주캠퍼스 구성원)",
+   "format": "AI 활용 숏폼 영상(MP4·MOV, 16:9 또는 9:16), 이메일",
+   "length": "20초~1분 30초",
+   "announce": "2027-01-06",
+   "note": "주최 원문(G-RISEON 등)을 찾지 못해 씽굿 값 사용, 12/22 18시 마감. 대학 부문과 일반 부문이 있고 개인 또는 3인 이하 팀, 참가비 언급 없음.",
+   "sourceUrl": null,
+   "findUrl": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113502",
+   "check": "aggregator"
+  },
+  {
+   "id": 31,
    "title": "남해군 농어촌 기본소득 주민 생활수기 공모전",
    "host": "남해군",
    "deadline": "2026-12-22",
@@ -602,7 +642,7 @@
    "check": "aggregator"
   },
   {
-   "id": 30,
+   "id": 32,
    "title": "1004섬분재정원 새 이름 공모",
    "host": "신안군",
    "deadline": "2026-12-23",
@@ -618,11 +658,11 @@
    "announce": "",
    "note": "언론 보도 기준, 상금 미확인",
    "sourceUrl": null,
-   "findUrl": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112490",
+   "findUrl": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113264",
    "check": "aggregator"
   },
   {
-   "id": 31,
+   "id": 33,
    "title": "제13회 주거복지활동 우수사례 공모",
    "host": "사단법인 한국주거복지포럼",
    "deadline": "2026-12-24",
@@ -642,7 +682,27 @@
    "check": "partial"
   },
   {
-   "id": 32,
+   "id": 34,
+   "title": "'코로나 피해 소상공인 특별채무조정 프로그램' 명칭 공모전",
+   "host": "캠코(한국자산관리공사)",
+   "deadline": "2026-12-29",
+   "field": "네이밍",
+   "effort": "quick",
+   "topPrize": 2000000,
+   "totalPrize": 2600000,
+   "openToAll": true,
+   "age": "",
+   "region": "",
+   "format": "네이버폼 온라인 접수(명칭+이유)",
+   "length": "명칭 1개+짧은 이유",
+   "announce": "2027년 1월 중",
+   "note": "캠코 원문 공지를 못 찾아 콘테스트코리아 값 사용. 마감일이 위비티 12/30, 콘테스트코리아·씽유 12/29로 다르며, 사용자가 12/10 이미 제출한 건임.",
+   "sourceUrl": null,
+   "findUrl": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112729",
+   "check": "aggregator"
+  },
+  {
+   "id": 35,
    "title": "2027 K-디카시저널 디카시 신춘문예",
    "host": "K-디카시저널",
    "deadline": "2026-12-30",
@@ -662,7 +722,7 @@
    "check": "aggregator"
   },
   {
-   "id": 33,
+   "id": 36,
    "title": "2026년 디지털새싹 수기 공모전",
    "host": "한국과학창의재단",
    "deadline": "2026-12-30",
@@ -682,7 +742,7 @@
    "check": "aggregator"
   },
   {
-   "id": 34,
+   "id": 37,
    "title": "2026 청년 전세사기 피해예방 수기 공모전 (전세사기 ZERO 챌린지)",
    "host": "KB국민은행·HUG 주택도시보증공사·사단법인 사피엔스4.0",
    "deadline": "2026-12-31",
@@ -698,11 +758,11 @@
    "announce": "2027-01-27",
    "note": "전세사기 피해 경험 없어도 응모 가능(모음 사이트·기사). 공식 누리집은 인증서 오류로 열리지 않아 올콘·위비티·기사 값 사용, 심사 1/11~22.",
    "sourceUrl": null,
-   "findUrl": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112470",
+   "findUrl": "https://www.all-con.co.kr/view/contest/545448",
    "check": "aggregator"
   },
   {
-   "id": 35,
+   "id": 38,
    "title": "연구과제 상시 제안",
    "host": "국토연구원",
    "deadline": "2026-12-31",
@@ -722,7 +782,7 @@
    "check": "partial"
   },
   {
-   "id": 36,
+   "id": 39,
    "title": "내 생각대로 돌아가는 자원순환 아이디어 공모",
    "host": "기후에너지환경부",
    "deadline": "2026-12-31",
@@ -742,7 +802,7 @@
    "check": "aggregator"
   },
   {
-   "id": 37,
+   "id": 40,
    "title": "제1회 푸슐랭 짧은 글 공모전",
    "host": "푸슐랭(네이버 카페)",
    "deadline": "2026-12-31",
@@ -762,7 +822,7 @@
    "check": "aggregator"
   },
   {
-   "id": 38,
+   "id": 41,
    "title": "닭도리탕은 도리당 연말 콘텐츠 공모전",
    "host": "주식회사 도리당",
    "deadline": "2026-12-31",
@@ -782,7 +842,7 @@
    "check": "aggregator"
   },
   {
-   "id": 39,
+   "id": 42,
    "title": "우리가 쓰는 국민추천제 첫 문장 - 국민추천제 홍보 문구 공모",
    "host": "인사혁신처",
    "deadline": "2026-12-31",
@@ -802,7 +862,47 @@
    "check": "verified"
   },
   {
-   "id": 40,
+   "id": 43,
+   "title": "2027 문학동아 신인상 공모",
+   "host": "문학동아, 뉴스에디션",
+   "deadline": "2026-12-31",
+   "field": "글쓰기",
+   "effort": "day",
+   "topPrize": null,
+   "totalPrize": null,
+   "openToAll": true,
+   "age": "",
+   "region": "",
+   "format": "이메일: 신청서 1매+작품묶음 한글파일 1개",
+   "length": "시 5편 또는 수필 2편",
+   "announce": "2027년 1월 중",
+   "note": "미등단 신인만 응모 가능(등단 작가 불가), 상금 없이 작가 활동 지원·작품집 발행. 원문을 못 찾아 콘테스트코리아 값 사용.",
+   "sourceUrl": null,
+   "findUrl": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612020007",
+   "check": "aggregator"
+  },
+  {
+   "id": 44,
+   "title": "아르콘의 AI디어 어워즈",
+   "host": "컴투스 (제우스: 오만의 신)",
+   "deadline": "2026-12-31",
+   "field": "디자인",
+   "effort": "hours",
+   "topPrize": 3000000,
+   "totalPrize": 10000000,
+   "openToAll": false,
+   "age": "만 19세 이상",
+   "region": "",
+   "format": "게임 공식 팬아트 게시판에 '[응모]' 제목으로 등록(이미지·4컷 만화·짧은 영상 자유)",
+   "length": "형식 자유",
+   "announce": "2027-01-07",
+   "note": "게임 '제우스: 오만의 신'의 AI 모드를 AI로 표현하는 팬아트 공모. 원문 마감은 12/31 23:59이고 위비티만 2027-01-01로 적음.",
+   "sourceUrl": "https://zeus.com2us.com/events/aidea-awards",
+   "findUrl": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112817",
+   "check": "verified"
+  },
+  {
+   "id": 45,
    "title": "해상 친환경 선박연료 공급 아이디어 공모전(울산항 해상 벙커링 솔루션)",
    "host": "울산항만공사",
    "deadline": "2026-12-31",
@@ -822,7 +922,7 @@
    "check": "verified"
   },
   {
-   "id": 41,
+   "id": 46,
    "title": "제2회 가장 4적인 공모전",
    "host": "할아버지(가장4 운영)",
    "deadline": "2026-12-31",
@@ -842,7 +942,7 @@
    "check": "partial"
   },
   {
-   "id": 42,
+   "id": 47,
    "title": "제25회 사계절문학상 공모",
    "host": "사계절출판사",
    "deadline": "2026-12-31",
@@ -862,7 +962,7 @@
    "check": "partial"
   },
   {
-   "id": 43,
+   "id": 48,
    "title": "제2회 외황강 문학상",
    "host": "울산광역시 남구",
    "deadline": "2026-12-31",
@@ -882,7 +982,7 @@
    "check": "verified"
   },
   {
-   "id": 44,
+   "id": 49,
    "title": "소소한설 공모전",
    "host": "도서출판 득수",
    "deadline": "2026-12-31",
@@ -902,7 +1002,7 @@
    "check": "aggregator"
   },
   {
-   "id": 45,
+   "id": 50,
    "title": "제3회 더블하트 백일장",
    "host": "더블하트(주)",
    "deadline": "2026-12-31",
@@ -922,7 +1022,7 @@
    "check": "aggregator"
   },
   {
-   "id": 46,
+   "id": 51,
    "title": "2026 KSDC DB 활용 사례 공모전",
    "host": "한국사회과학데이터센터",
    "deadline": "2026-12-31",
@@ -942,7 +1042,7 @@
    "check": "verified"
   },
   {
-   "id": 47,
+   "id": 52,
    "title": "2027년 1월 시시한창작그림책 공모전",
    "host": "시시한출판",
    "deadline": "2026-12-31",
@@ -962,7 +1062,7 @@
    "check": "verified"
   },
   {
-   "id": 48,
+   "id": 53,
    "title": "그날, 무슨 일이 있었냐면 창작 스토리 공모전",
    "host": "루프웍스",
    "deadline": "2026-12-31",
@@ -982,7 +1082,7 @@
    "check": "aggregator"
   },
   {
-   "id": 49,
+   "id": 54,
    "title": "2027년도 제8회 미니픽션 신인상 공모",
    "host": "한국미니픽션작가회",
    "deadline": "2026-12-31",
@@ -1002,7 +1102,7 @@
    "check": "aggregator"
   },
   {
-   "id": 50,
+   "id": 55,
    "title": "제1회 기프트하다 슬로건 공모전",
    "host": "기프트하다",
    "deadline": "2026-12-31",
@@ -1022,7 +1122,7 @@
    "check": "aggregator"
   },
   {
-   "id": 51,
+   "id": 56,
    "title": "전세사기 ZERO 챌린지 청년 전세사기 피해예방 수기 공모전",
    "host": "KB국민은행·주택도시보증공사(HUG)",
    "deadline": "2026-12-31",
@@ -1038,11 +1138,11 @@
    "announce": "2027-01-27",
    "note": "접수 사이트는 인증서 오류로 열지 못함. 접수시작은 올콘, 대상 300만·총 1,200만(10편)·발표일은 디지털투데이 기사 기준. 피해 경험 없어도 응모 가능.",
    "sourceUrl": null,
-   "findUrl": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112470",
+   "findUrl": "https://www.all-con.co.kr/view/contest/545448",
    "check": "aggregator"
   },
   {
-   "id": 52,
+   "id": 57,
    "title": "한국소설신인상",
    "host": "사단법인 한국소설가협회",
    "deadline": "2026-12-31",
@@ -1062,7 +1162,7 @@
    "check": "aggregator"
   },
   {
-   "id": 53,
+   "id": 58,
    "title": "2027년 상상인 신춘문예 공모",
    "host": "상상인",
    "deadline": "2027-01-05",
@@ -1082,7 +1182,7 @@
    "check": "aggregator"
   },
   {
-   "id": 54,
+   "id": 59,
    "title": "제1회 ALONA 웹소설 공모전",
    "host": "알로나",
    "deadline": "2027-01-10",
@@ -1102,7 +1202,7 @@
    "check": "partial"
   },
   {
-   "id": 55,
+   "id": 60,
    "title": "제 6회 (전국)스마트폰 건강문화 실천 공모전",
    "host": "게임.스마트폰 중독예방 시민연대",
    "deadline": "2027-01-10",
@@ -1122,7 +1222,7 @@
    "check": "aggregator"
   },
   {
-   "id": 56,
+   "id": 61,
    "title": "상주시 대표축제 대국민 아이디어 공모전",
    "host": "상주시",
    "deadline": "2027-01-15",
@@ -1142,7 +1242,7 @@
    "check": "partial"
   },
   {
-   "id": 57,
+   "id": 62,
    "title": "사랑의열매 배분사업 아이디어 공모전",
    "host": "사회복지공동모금회",
    "deadline": "2027-01-15",
@@ -1162,7 +1262,7 @@
    "check": "verified"
   },
   {
-   "id": 58,
+   "id": 63,
    "title": "2027년 SBS문화재단 극본공모전",
    "host": "SBS문화재단",
    "deadline": "2027-01-18",
@@ -1178,11 +1278,11 @@
    "announce": "",
    "note": "재단 요강 페이지는 제목만 읽히고 본문은 못 읽음, 일정·상금은 위비티 값. 기성·신인 모두 응모 가능, 통합 대상 1억, 부문별 최우수 5천만(미니)·3천만(단막) 등. 위비티 총상금 '5천만원 이상' 표기가 부문 합계와 맞지 않아 총상금은 비움.",
    "sourceUrl": "https://foundation.sbs.co.kr/drama/introduce/",
-   "findUrl": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112716",
+   "findUrl": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113526",
    "check": "partial"
   },
   {
-   "id": 59,
+   "id": 64,
    "title": "2027 오펜 공모전 (스토리텔러)",
    "host": "(주)씨제이이엔엠",
    "deadline": "2027-01-18",
@@ -1202,7 +1302,7 @@
    "check": "partial"
   },
   {
-   "id": 60,
+   "id": 65,
    "title": "2027년 시산맥 신춘문예 공모",
    "host": "시산맥",
    "deadline": "2027-01-20",
@@ -1222,7 +1322,7 @@
    "check": "aggregator"
   },
   {
-   "id": 61,
+   "id": 66,
    "title": "WCF 부산관광 콘텐츠 공모전 (DEAR BUSAN)",
    "host": "부산광역시",
    "deadline": "2027-01-31",
@@ -1242,7 +1342,7 @@
    "check": "partial"
   },
   {
-   "id": 62,
+   "id": 67,
    "title": "2027 제3회 소원문학상",
    "host": "(주)소원나무",
    "deadline": "2027-01-31",
@@ -1262,7 +1362,7 @@
    "check": "partial"
   },
   {
-   "id": 63,
+   "id": 68,
    "title": "제17회 천강문학상 작품 공모",
    "host": "의령군",
    "deadline": "2027-01-31",
@@ -1282,7 +1382,27 @@
    "check": "partial"
   },
   {
-   "id": 64,
+   "id": 69,
+   "title": "2027년 제12회 투데이신문 직장인 신춘문예",
+   "host": "투데이신문사, 한국문화콘텐츠21",
+   "deadline": "2027-02-01",
+   "field": "글쓰기",
+   "effort": "day",
+   "topPrize": 3000000,
+   "totalPrize": null,
+   "openToAll": false,
+   "age": "",
+   "region": "",
+   "format": "A4 출력본 2부 우편 접수(마감일 소인 유효, 이메일 불가)",
+   "length": "단편소설 원고지 70매 내외 1편 / 시 3편 / 수필 원고지 15매 내외 2편",
+   "announce": "2027-03 중순",
+   "note": "국내외 현직 직장인(비정규직 포함)만 응모 가능하고 기성 등단자는 불가. 상금은 단편소설 300만 원, 시·수필 각 150만 원(부문별 당선 편수가 기사에 없어 총상금은 비움). 마감은 원문 2/1로 위비티 2/2와 다르고, 접수 시작일은 원문에 없음(씽유는 12/1). 응모료는 기사에 언급이 없음.",
+   "sourceUrl": "https://www.ntoday.co.kr/news/articleView.html?idxno=131434",
+   "findUrl": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112725",
+   "check": "verified"
+  },
+  {
+   "id": 70,
    "title": "[좋은생각] 제22회 생활문예대상 공모전",
    "host": "좋은생각사람들",
    "deadline": "2027-02-15",
@@ -1298,11 +1418,11 @@
    "announce": "",
    "note": "제21회 대상 300만원(참고)",
    "sourceUrl": null,
-   "findUrl": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112681",
+   "findUrl": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113341",
    "check": "aggregator"
   },
   {
-   "id": 65,
+   "id": 71,
    "title": "제8회 보리 〈개똥이네 놀이터〉 창작동화 공모전",
    "host": "보리출판사",
    "deadline": "2027-02-26",
@@ -1318,11 +1438,11 @@
    "announce": "2027-04-29",
    "note": "",
    "sourceUrl": "https://blog.boribook.com/blogs/1001",
-   "findUrl": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112687",
+   "findUrl": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113500",
    "check": "verified"
   },
   {
-   "id": 66,
+   "id": 72,
    "title": "제2회 문학과 예술 출간 공모전",
    "host": "문예술",
    "deadline": "2027-02-28",
@@ -1342,7 +1462,7 @@
    "check": "aggregator"
   },
   {
-   "id": 67,
+   "id": 73,
    "title": "GoodNovel 시리즈 웹소설 공모전 ⎹ 영감 버스: 첫 번째 정류장【사랑 갈아타겠습니다！】",
    "host": "굿노벨 (GoodNovel)",
    "deadline": "2027-03-02",
@@ -1362,7 +1482,7 @@
    "check": "aggregator"
   },
   {
-   "id": 68,
+   "id": 74,
    "title": "2027 5·18문학상 신인상 작품 공모",
    "host": "5‧18기념재단",
    "deadline": "2027-03-11",
@@ -1382,7 +1502,7 @@
    "check": "aggregator"
   },
   {
-   "id": 69,
+   "id": 75,
    "title": "제2회 그린스테이지 희곡 공모전",
    "host": "서강대학교 커뮤니케이션센터·나르샤재단",
    "deadline": "2027-03-31",
@@ -1402,7 +1522,7 @@
    "check": "aggregator"
   },
   {
-   "id": 70,
+   "id": 76,
    "title": "제11회 디멘시아문학상 공모전",
    "host": "디멘시아북스",
    "deadline": "2027-04-30",
@@ -1422,7 +1542,7 @@
    "check": "aggregator"
   },
   {
-   "id": 71,
+   "id": 77,
    "title": "제03회 문예지 시울 원고 공모전",
    "host": "문화출판 더하다",
    "deadline": "2027-04-30",
@@ -1442,7 +1562,7 @@
    "check": "aggregator"
   },
   {
-   "id": 72,
+   "id": 78,
    "title": "GoodNovel 제2회 대형 웹소설 공모전 (WRITE YOUR WORLD)",
    "host": "GoodNovel",
    "deadline": "2027-05-01",
@@ -1458,11 +1578,11 @@
    "announce": "",
    "note": "공식 페이지는 공모전명만 글자로 있고 요강은 이미지라 미확인. 총상금 5천만원은 링커리어, 1등 5,000달러는 위비티 값. 접수 시작일 위비티 11/2, 링커리어 11/4로 다름.",
    "sourceUrl": "https://www.goodnovel.com/contests/write-your-world",
-   "findUrl": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112237",
+   "findUrl": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202611040026",
    "check": "partial"
   },
   {
-   "id": 73,
+   "id": 79,
    "title": "제1회 자갈치문학상 공모",
    "host": "자갈치문학상운영위원회",
    "deadline": "2027-05-31",
@@ -1482,7 +1602,7 @@
    "check": "aggregator"
   },
   {
-   "id": 74,
+   "id": 80,
    "title": "제7회 문화 간 단편소설 공모전 (INK-7)",
    "host": "에스페란토 문학 아카데미",
    "deadline": "2027-06-30",
@@ -1502,7 +1622,7 @@
    "check": "verified"
   },
   {
-   "id": 75,
+   "id": 81,
    "title": "문익환 목사 창작희곡 공모전",
    "host": "문익환 공연작품 기획모임(김형수, 문성근, 이창동, 정도상)",
    "deadline": "2027-12-31",
